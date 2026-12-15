@@ -1,5 +1,38 @@
 <!DOCTYPE html>
 </html>
+<head>
+<meta charset="UTF-8">
+<title>Password Protected Page</title>
+<style>
+#protectedContent { display: none; }
+</style>
+</head>
+<body>
+<div id="protectedContent">
+<h2>Welcome!</h2>
+<p>This content is hidden until you enter the password.</p>
+</div>
+
+<script>
+const password = "mySecret123"; // CHANGE THIS
+let passcode = prompt("Enter password to view this page:");
+
+while (passcode !== password) {
+    if (passcode === null) {
+        // User clicked Cancel
+        alert("Access denied. Closing page...");
+        window.close(); // May not work in all browsers
+        return;
+    }
+    alert("Incorrect password! Try again.");
+    passcode = prompt("Enter password to view this page:");
+}
+
+// Password correct
+alert("Access granted!");
+document.getElementById("protectedContent").style.display = "block";
+</script>
+</body>
 <h2>When Teacher Walks By🤣</h3>
 <button onclick="openIXL()">Open Your Educational Link</button>
 
