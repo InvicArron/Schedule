@@ -1,24 +1,452 @@
 <!DOCTYPE html>
-<html>
+</html>
 <head>
-<title>Password Gate</title>
-<script>
-function checkPassword() {
-    var password = "Bobby"; // set your password here
-    var userPass = prompt("Bobby:");
+<meta charset="UTF-8">
+<title>Password Protected Page</title>
+<style>
+#protectedContent { display: none; }
+</style>
+</head>
+<body>
+<div id="protectedContent">
+<h2>Welcome!</h2>
+<p>This content is hidden until you enter the password.</p>
+</div>
 
-    if (userPass === password) {
-        // Password correct: redirect to your real site
-        window.location.href = "https://invicarron.github.io/Schedule/";
-    } else {
-        // Password incorrect: keep asking
-        checkPassword();
+<script>
+const password = "mySecret123"; // CHANGE THIS
+let passcode = prompt("Enter password to view this page:");
+
+while (passcode !== password) {
+    if (passcode === null) {
+        // User clicked Cancel
+        alert("Access denied. Closing page...");
+        window.close(); // May not work in all browsers
+        return;
     }
+    alert("Incorrect password! Try again.");
+    passcode = prompt("Enter password to view this page:");
+}
+
+// Password correct
+alert("Access granted!");
+document.getElementById("protectedContent").style.display = "block";
+</script>
+</body>
+<h2>When Teacher Walks By🤣</h3>
+<button onclick="openIXL()">Open Your Educational Link</button>
+
+<script>
+function openIXL() {
+    // Replace the URL below with any educational link
+    window.open("https://www.ixl.com/math/algebra-1/solve-a-system-of-equations-using-any-method", "_blank");
 }
 </script>
-</head>
-<body onload="checkPassword()">
-<h1>Access Restricted</h1>
-</body>
+
+  <meta charset="UTF-8" />
+    <title>Cloak Demo</title>
+  </head>
+  <body>
+    <h2>Cloaked URL Opener🤫</h2>
+
+    <input type="text" id="url" placeholder="Enter a URL" />
+    <button onclick="openCloak()">Open Cloaked Site</button>
+
+    <script>
+      function openCloak() {
+        var url = document.getElementById("url").value;
+
+        if (!url) return;
+
+        // Add https if missing
+        if (!url.startsWith("http://") && !url.startsWith("https://")) {
+          url = "https://" + url;
+        }
+
+        var win = window.open("about:blank", "_blank");
+
+        if (!win) {
+          alert("Please allow pop-ups!");
+          return;
+        }
+
+        win.document.write(`
+        <!DOCTYPE html>
+        <html>
+        <head><title>Page Title</title></head>
+        <body style="margin:0">
+        <iframe src="${url}"
+        style="width:100%;height:100vh;border:none;">
+        </iframe>
+        </body>
+        </html>
+    `);
+      }
+    </script>
+
+    <h1>First Period🫩</h1>
+
+    <b style="color: red">ADDED PEOPLE:</b>
+    <b style="color: red">
+      Anyone With Link Is Automaically Added,
+    </b>
+
+    <b style="color: red">RULES:</b>
+    <b style="color: red">
+      All game should sites are unblocked when recommending, All YT's should be family friendly when recommending,
+      Respecting Owner No Leaking Site.
+     CREDITS:Children.
+    </b>
+
+    <h1>Second Period😴</h1>
+    <b>
+      CP means Copy and Paste
+      <p></p>
+      <style>
+        body {
+          background-image: url("https://img.magnific.com/premium-photo/blank-chalkboard_959815-1217.jpg");
+          background-repeat: no-repeat; /* prevents tiling */
+          background-size: 500%; /* covers half the page */
+          background-attachment: fixed; /* keeps image fixed when scrolling */
+        }
+      </style>  
+      
+  
+
+      <p style="color: red">Static opener:</p>
+      <a href="https://static.app/html-viewer" target="_blank" rel="noopener noreferrer">
+        https://static.app/html-viewer
+      </a>
+      <p style="color: red">Flvto converter youtube:</p>
+      <a href="https://flvto.nu/en4/++" target="_blank" rel="noopener noreferrer" a="">https://flvto.nu/en4/++</a>
+      <p style="color: red">Brave browser:</p>
+      <a href="https://search.brave.com/" target="_blank" rel="noopener noreferrer">https://search.brave.com/</a>
+      <p style="color: red">Pacman:</p>
+      <a
+        href="https://searchplayground.google/pacman/halloween/?hl=en&amp;gl=us"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://searchplayground.google/pacman/halloween/?hl=en&amp;gl=us
+      </a>
+      <p style="color: red">Ping website:</p>
+      <a href="https://www.pingwebsite.com/" target="_blank" rel="noopener noreferrer">https://www.pingwebsite.com/</a>
+      <p style="color: red">W3school opener:</p>
+      <a
+        href="https://www.w3schools.com/html/tryit.asp?filename=tryhtml_default"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://www.w3schools.com/html/tryit.asp?filename=tryhtml_default
+      </a>
+      <p style="color: red">HomineLudens:</p>
+      <a href="https://microstudio.io/HomineLudens" target="_blank" rel="noopener noreferrer" a="">
+        https://microstudio.io/HomineLudens
+      </a>
+      <p style="color: red">Youtube:</p>
+      <a href="https://youtubetoolkit.com/" target="_blank" rel="noopener noreferrer" a="">
+        https://youtubetoolkit.com/
+      </a>
+      <p style="color: red">Scratch CP:</p>
+      <a href="https://scratch.mit.edu/projects/1384759410/" target="_blank" rel="noopener noreferrer" a="">
+        https://scratch.mit.edu/projects/1384759410/
+      </a>
+      <p style="color: red">Scratch Game CP:</p>
+      <a href="https://scratch.mit.edu/projects/1384759410/" target="_blank" rel="noopener noreferrer" a="">
+        https://scratch.mit.edu/projects/1384759410/
+      </a>
+      <p style="color: red">Triple T:</p>
+      <a
+        href="https://s3.dualstack.us-east-1.amazonaws.com/leahh-5a8u/index.html"
+        target="_blank"
+        rel="noopener noreferrer"
+        a=""
+      >
+        https://s3.dualstack.us-east-1.amazonaws.com/ralsei/index.html
+      </a>
+      <a
+        href="https://s3.dualstack.us-east-1.amazonaws.com/leahh-5a8u/index.html"
+        target="_blank"
+        rel="noopener noreferrer"
+        a=""
+      >
+        https://s3.dualstack.us-east-1.amazonaws.com/ralsei/index.html
+      </a>
+      <a href="https://s3.us-east-1.amazonaws.com/leahh-5a8u/index.html" target="_blank" rel="noopener noreferrer" a="">
+        https://s3.us-east-1.amazonaws.com/leahh-5a8u/index.html
+      </a>
+      <a
+        href="https://s3.dualstack.us-east-1.amazonaws.com/lmeyo-cok1/index.html"
+        target="_blank"
+        rel="noopener noreferrer"
+        a=""
+      >
+        https://s3.dualstack.us-east-1.amazonaws.com/lmeyo-cok1/index.html
+      </a>
+      <a href="https://s3.us-east-1.amazonaws.com/leahh-5a8u/index.html" target="_blank" rel="noopener noreferrer" a="">
+        https://s3.us-east-1.amazonaws.com/leahh-5a8u/index.html
+      </a>
+      <p style="color: red">Cherri:</p>
+      <a
+        href="https://chrisets.s3.amazonaws.com/index.html#goog_rewarded"
+        target="_blank"
+        rel="noopener noreferrer"
+        a=""
+      >
+        https://chrisets.s3.amazonaws.com/index.html#goog_rewarded
+      </a>
+      <p style="color: red">Material:</p>
+      <a
+        href="https://s3.amazonaws.com/tabiri/index.html
+"
+        target="_blank"
+        rel="noopener noreferrer"
+        a=""
+      >
+        https://s3.amazonaws.com/tabiri/index.html
+      </a>
+      <p style="color: red">Fern:</p>
+      <a
+        href="https://readingsets.s3.dualstack.us-east-1.amazonaws.com/index.svg#goog_rewarded "
+        target="_blank"
+        rel="noopener noreferrer"
+        a=""
+      >
+        https://readingsets.s3.dualstack.us-east-1.amazonaws.com/index.svg#goog_rewarded
+      </a>
+      <a href="https://readingsets.s3.amazonaws.com/index.html#goog_rewarded" target="_blank" rel="noopener noreferrer">
+        https://readingsets.s3.amazonaws.com/index.html#goog_rewarded
+      </a>
+      <a href="http://readingsets.s3.amazonaws.com/index.svg#goog_rewarded" target="_blank" rel="noopener noreferrer">
+        http://readingsets.s3.amazonaws.com/index.svg#goog_rewarded
+      </a>
+      <a href="https://readingsets.s3.amazonaws.com/math.html " target="_blank" rel="noopener noreferrer">
+        https://readingsets.s3.amazonaws.com/math.html
+      </a>
+
+      <a href="https://s3.amazonaws.com/readingsets/index.svg " target="_blank" rel="noopener noreferrer">
+        https://s3.amazonaws.com/readingsets/index.svg
+      </a>
+      <a href="https://s3.amazonaws.com/readingsets/math.html" target="_blank" rel="noopener noreferrer">
+        https://s3.amazonaws.com/readingsets/math.html
+      </a>
+      <a href="https://ferndc.s3.amazonaws.com/index.html#goog_rewarded" target="_blank" rel="noopener noreferrer">
+        https://ferndc.s3.amazonaws.com/index.html#goog_rewarded
+      </a>
+      <p style="color: red">Bull-33:</p>
+      <a href="https://bullpxbk.s3.amazonaws.com/index.svg?r=" target="_blank" rel="noopener noreferrer">
+        https://bullpxbk.s3.amazonaws.com/index.svg?r=
+      </a>
+      <p style="color: red">Strawberry:</p>
+      <a href="https://s3.us-east-1.amazonaws.com/strawberrii/index.html" target="_blank" rel="noopener noreferrer">
+        https://s3.us-east-1.amazonaws.com/strawberrii/index.html
+      </a>
+      <p style="color: red">Refract:</p>
+      <a href="https://s3.us-east-2.amazonaws.com/roughpebble80/index.html" target="_blank" rel="noopener noreferrer">
+        https://s3.us-east-2.amazonaws.com/roughpebble80/index.html
+      </a>
+      <p style="color: red">Studyhub:</p>
+      <a href="https://s3.amazonaws.com/lightspeeds/index.html" target="_blank" rel="noopener noreferrer">
+        https://s3.amazonaws.com/lightspeeds/index.html
+      </a>
+      <p style="color: red">Lucide:</p>
+      <a href="https://s3.amazonaws.com/aphistory/study" target="_blank" rel="noopener noreferrer">
+        https://s3.amazonaws.com/aphistory/study
+      </a>
+      <p style="color: red">CubeAndSaw:</p>
+      <a href="https://microstudio.io/HomineLudens/cas/" target="_blank" rel="noopener noreferrer">
+        https://microstudio.io/HomineLudens/cas/
+      </a>
+      <p style="color: red">Astra CP:</p>
+      <a href="" target="_blank" rel="noopenerdistrict.slusdedu.org/ noreferrer">district.slusdedu.org/</a>
+      <p style="color: red">Gn Math:</p>
+      <a
+        href="https://cdn.jsdelivr.net/gh/haa430281-glitch/Yoeygn@main/gnmath.svg"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://cdn.jsdelivr.net/gh/haa430281-glitch/Yoeygn@main/gnmath.svg
+      </a>
+      <p style="color: red">Artic:</p>
+      <a href="https://storage.googleapis.com/math-homework/index.html" target="_blank" rel="noopener noreferrer">
+        https://storage.googleapis.com/math-homework/index.html
+      </a>
+      <p style="color: red">Opium:</p>
+      <a href="https://storage.googleapis.com/gclassroom/study.html" target="_blank" rel="noopener noreferrer">
+        https://storage.googleapis.com/gclassroom/study.html
+      </a>
+      <p style="color: red">Daydream X:</p>
+      <a
+        href="https://cdn.jsdelivr.net/gh/newrelightedteam/nirbytes/index.svg"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://cdn.jsdelivr.net/gh/newrelightedteam/nirbytes/index.svg
+      </a>
+      <p style="color: red">Petezah:</p>
+      <a
+        href="https://cdn.jsdelivr.net/gh/newrelightedteam/math@master/nirbytes.svg"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://cdn.jsdelivr.net/gh/newrelightedteam/math@master/nirbytes.svg
+      </a>
+      <p style="color: red">New Lucid:</p>
+      <a href="https://s3.amazonaws.com/aphistory/study" target="_blank" rel="noopener noreferrer">
+        https://s3.amazonaws.com/aphistory/study
+      </a>
+      <p style="color: red">Microstudio:</p>
+      <a href="https://microstudio.io/HomineLudens" target="_blank" rel="noopener noreferrer">
+        https://microstudio.io/HomineLudens
+      </a>
+      <p style="color: red">Onecomplier:</p>
+      <a href="https://onecompiler.com/html/43thyzs3e" target="_blank" rel="noopener noreferrer">
+        https://onecompiler.com/html/43thyzs3e
+      </a>
+      <p style="color: red">Digia:</p>
+      <a href="https://www.digia.tech/tools/html-viewer/" target="_blank" rel="noopener noreferrer">
+        https://www.digia.tech/tools/html-viewer/
+      </a>
+
+      <p style="color: red">EaglerCraft CP:</p>
+      <a
+        href="https://saugatcho.github.io/Eaglercraft-Launcher/clients/galactic.html"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://saugatcho.github.io/Eaglercraft-Launcher/clients/galactic.html
+      </a>
+      <p style="color: red">EaglerCraft Areo CP:</p>
+      <a
+        href="https://saugatcho.github.io/Eaglercraft-Launcher/clients/aero.html"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://saugatcho.github.io/Eaglercraft-Launcher/clients/aero.html
+      </a>
+      <p style="color: red">EaglerCraft Galatic CP:</p>
+      <a href="https://saugatcho.github.io/Eaglercraft-Launcher/" target="_blank" rel="noopener noreferrer">
+        https://saugatcho.github.io/Eaglercraft-Launcher/
+      </a>
+      <p style="color: red">EaglerCraft Hacking CP:</p>
+      <a
+        href="https://saugatcho.github.io/Eaglercraft-Launcher/clients/deathclient.html"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://saugatcho.github.io/Eaglercraft-Launcher/clients/deathclient.html
+      </a>
+
+      <h1>Third Period🥱</h1>
+      <p style="color: red">YT URL (put into https://youtubetoolkit.com/):</p>
+      https://www.youtube.com/shorts/12W8DfXD1RM https://www.youtube.com/watch?v=CIh_3XZzRZY
+      https://www.youtube.com/watch?v=zYdn8v-Fmb8 https://www.youtube.com/watch?v=7bDJxgWElG0
+      https://www.youtube.com/watch?v=Figh4TVH24A https://www.youtube.com/watch?v=rMKILXV6gDI&amp;list=LL&amp;index=3
+      https://www.youtube.com/watch?v=ZOjYg_yFYfQ&amp;list=LL&amp;index=4
+      https://www.youtube.com/watch?v=8HTTNojkcRw&amp;list=LL&amp;index=5
+      https://www.youtube.com/watch?v=dE25y2Bw8u0&amp;list=LL&amp;index=7
+      https://www.youtube.com/watch?v=DXt2ifS73yY&amp;list=LL&amp;index=9
+      https://www.youtube.com/watch?v=y5IdSoHdkgg&amp;list=LL&amp;index=13
+      https://www.youtube.com/watch?v=bQPJu1CBiNQ&amp;list=LL&amp;index=14
+      https://www.youtube.com/watch?v=k8abyb9W5g8&amp;list=LL&amp;index=16
+      https://www.youtube.com/watch?v=wVYzbT2cMrg&amp;list=LL&amp;index=18
+      https://www.youtube.com/watch?v=-xFgoazzqtM&amp;list=LL&amp;index=20
+      https://www.youtube.com/watch?v=rjos-oZVTwo&amp;list=LL&amp;index=21
+      https://www.youtube.com/watch?v=J9WwEVfnsEQ&amp;list=LL&amp;index=24
+      https://www.youtube.com/watch?v=JwUENNwlWcc&amp;list=LL&amp;index=25
+      https://www.youtube.com/watch?v=8t8YBu7bdT0&amp;list=LL&amp;index=26
+      https://www.youtube.com/watch?v=7wB4Wc5r8Bw&amp;list=LL&amp;index=27
+      https://www.youtube.com/watch?v=_e4hooIVPCQ&amp;list=LL&amp;index=28
+      https://www.youtube.com/watch?v=9wecSt_QSQA&amp;list=LL&amp;index=31
+      https://www.youtube.com/watch?v=r9C9xzmd9HQ&amp;list=LL&amp;index=32
+      https://www.youtube.com/watch?v=v5tr-Kumw1g&amp;list=LL&amp;index=33
+      https://www.youtube.com/watch?v=5hG_nAYEC2g&amp;list=LL&amp;index=36
+      https://www.youtube.com/watch?v=8-4iXHy7SIQ&amp;list=LL&amp;index=39
+      https://www.youtube.com/watch?v=X_PxPEpmgJw&amp;list=LL&amp;index=41
+      https://www.youtube.com/watch?v=n31TjlEGWbs&amp;list=LL&amp;index=42 https://www.youtube.com/shorts/gUbarbxEvyA
+      https://www.youtube.com/shorts/TLd0p1u9F9Y https://www.youtube.com/watch?v=c4O4ngK8cFM
+      https://www.youtube.com/watch?v=5s0x1CJceN4 https://www.youtube.com/watch?v=8q3gc9r_M3w&amp;t=21s
+      https://www.youtube.com/watch?v=eSWni1Ze2eQ https://www.youtube.com/watch?v=Pl9BtwmulIg
+      https://www.youtube.com/shorts/r5AGXoQy0HE https://www.youtube.com/shorts/W9ln161P3Bc
+      https://www.youtube.com/shorts/Qod_pKuUwKU https://www.youtube.com/shorts/05jR9MQiBLE
+      https://www.youtube.com/shorts/SnUyZZWTPR8 https://www.youtube.com/shorts/j5GLGbZGz0M
+      https://www.youtube.com/shorts/pjCXDuwoLDA https://www.youtube.com/shorts/IoOgH1QC1yo
+      https://www.youtube.com/shorts/tt1NWEsJdlI https://www.youtube.com/shorts/zIMlrUivq_M
+      https://www.youtube.com/shorts/XINuFguyUbY https://www.youtube.com/shorts/rnJkqLBHm5o
+      https://www.youtube.com/watch?v=UDPM-iSw3GA&amp;t=1s https://www.youtube.com/watch?v=N_eiK11o3_s
+      https://www.youtube.com/watch?v=PkI-vfHANSE https://www.youtube.com/shorts/a5R293xmHz4
+      https://www.youtube.com/watch?v=fi2hEVaDh44
+      https://www.youtube.com/watch?v=CKGHTwXSj1M
+      https://www.youtube.com/watch?v=FZcTjE_PdBU&t=7598s
+      https://www.youtube.com/watch?v=HiV4mL3h-eg&t=269s
+      https://www.youtube.com/shorts/oVMzMqK-Br8
+      https://www.youtube.com/shorts/JoQGFaNuLok
+      https://www.youtube.com/shorts/gozE-ErZOwU
+      https://www.youtube.com/shorts/R_bi5sAgkDQ
+      https://www.youtube.com/shorts/Oe8r1q3tT5M
+      https://www.youtube.com/shorts/yUzuW753xno
+      https://www.youtube.com/shorts/Bi3F6QKmDJk
+      https://www.youtube.com/shorts/OBbyj777Izk
+      https://www.youtube.com/shorts/hTOBpDdm48I
+      https://www.youtube.com/shorts/6Td4kBj0VQg
+      https://www.youtube.com/shorts/wdtOYA2K6aM
+
+      <h1>Fourth Period🙂</h1>
+      <p style="color: red">Zip Bomb DONT CLICK:</p>
+      <a
+        href="https://studio.code.org/projects/applab/1eb0d855-fc2c-48e7-ac56-77ae5f9a899c"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://studio.code.org/projects/applab/1eb0d855-fc2c-48e7-ac56-77ae5f9a899c
+      </a>
+      <p style="color: red">Recommendations:</p>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSdE_S7HUChRd0a-W_iKHebxvQLGMjAQQeVrt6fh2MkYc0yaRQ/viewform?usp=publish-editor"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        
+        https://docs.google.com/forms/d/e/1FAIpQLSdE_S7HUChRd0a-W_iKHebxvQLGMjAQQeVrt6fh2MkYc0yaRQ/viewform?usp=publish-editor
+      </a>
+      <p style="color: red">Report Bugs:</p>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSdUJ_LpdPrpn7u8ontzZV2H0m3x_UfvFK_paRUOpBbUqXhKig/viewform?usp=publish-editor"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://docs.google.com/forms/d/e/1FAIpQLSdUJ_LpdPrpn7u8ontzZV2H0m3x_UfvFK_paRUOpBbUqXhKig/viewform?usp=publish-editor
+      </a>
+       <p style="color: red">Clear Search History(only works on chrome):</p>
+      <a
+        href="https://docs.google.com/presentation/d/14R_c7UhdBj08I2E3FRRpiT8-DtNvEP5lapuoKWR23A0/edit?usp=sharing"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://docs.google.com/presentation/d/14R_c7UhdBj08I2E3FRRpiT8-DtNvEP5lapuoKWR23A0/edit?usp=sharing</a>  
+  <h2>Secure Browsers🦆</h2>
+  <form id="ddg-site-search"//Put whatever browser your want// action="https://duckduckgo.com/" method="get" target="_blank">
+  <input type="search" name="q" id="ddg-query" placeholder="Search this site..." aria-label="Search this site" required />
+  <button type="submit">Search</button>
+</form>
+
+<script>
+(function () {
+  const form = document.getElementById("ddg-site-search");
+  const input = document.getElementById("ddg-query");
+  form.addEventListener("submit", function () {
+    const domain = window.location.hostname;
+    input.value = "site:" + domain + " " + input.value;
+  });
+})();
+</script>
+
+
+<button type="button" onclick="document.getElementById('demo').innerHTML = Date()">
+Date And Time</button>
+
+<p id="demo"></p>
+  </body>
 </html>
+
 
