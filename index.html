@@ -1,31 +1,76 @@
 <!DOCTYPE html>
-</html>
 <head>
 <meta charset="UTF-8">
 <title>Password Protected Page</title>
+
 <style>
-#protectedContent { display: none; }
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        padding: 40px;
+        text-align: center;
+    }
+
+    #loginBox {
+        background: white;
+        padding: 20px;
+        width: 300px;
+        margin: 0 auto;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    #protectedContent {
+        display: none;
+        margin-top: 30px;
+    }
+
+    input[type="password"] {
+        padding: 10px;
+        width: 80%;
+        margin-bottom: 10px;
+    }
+
+    button {
+        padding: 10px 20px;
+        cursor: pointer;
+    }
 </style>
 </head>
+
 <body>
+
+<div id="loginBox">
+    <h2>Enter Password</h2>
+    <input type="password" id="passwordInput" placeholder="Password">
+    <br>
+    <button onclick="checkPassword()">Submit</button>
+    <p id="errorMsg" style="color:red; display:none;">Incorrect password</p>
+</div>
+
 <div id="protectedContent">
-<h2>Welcome!</h2>
-<p>This content is hidden until you enter the password.</p>
+    <h2>Welcome!</h2>
+    <p>This content is hidden until you enter the password.</p>
 </div>
 
 <script>
-const password = "mySecret123"; // CHANGE THIS
-let passcode = prompt("Enter password to view this page:");
+    // You can change this password
+    const correctPassword = "my";
 
-    alert("Incorrect password! Try again.");
-    passcode = prompt("Enter password to view this page:");
-}
+    function checkPassword() {
+        const entered = document.getElementById("passwordInput").value;
 
-// Password correct
-alert("Access granted!");
-document.getElementById("protectedContent").style.display = "block";
+        if (entered === correctPassword) {
+            document.getElementById("loginBox").style.display = "none";
+            document.getElementById("protectedContent").style.display = "block";
+        } else {
+            document.getElementById("errorMsg").style.display = "block";
+        }
+    }
 </script>
+
 </body>
+</html>
 <h2>When Teacher Walks By🤣</h3>
 <button onclick="openIXL()">Open Your Educational Link</button>
 
