@@ -1,47 +1,44 @@
 <!DOCTYPE html>
 <head>
-<head>
 <meta charset="UTF-8">
 <title>Canvas</title>
-
 <style>
-    #protectedContent {
-        display: none;
-    }
+  #protectedContent {
+    display: none;
+  }
 </style>
 </head>
-
 <body>
 
 <div id="protectedContent">
-    <h2>Welcome!</h2>
-    <p>This content is hidden until you enter the password.</p>
+  <h2>Welcome!</h2>
+  <p>This content is hidden until you enter the password.</p>
 </div>
 
 <script>
-    const password = "P@$$Pass"; // CHANGE THIS
+const password = "P@$$Pass"; // CHANGE THIS
 
-    function requestPassword() {
-        const input = prompt("Enter password to view this page:");
+function requestPassword() {
+  const input = prompt("Enter password to view this page:");
 
-        if (input === null) {
-            alert("Access denied.");
-            return false;
-        }
+  // If user presses Cancel, input === null
+  // Treat Cancel the same as incorrect password
+  if (input === password) {
+    return true;
+  }
 
-        if (input === password) {
-            return true;
-        }
+  alert("Incorrect password! Try again.");
+  return requestPassword(); // keep asking
+}
 
-        alert("Incorrect password! Try again.");
-        return requestPassword(); // cleaner recursion instead of while loop
-    }
-
-    if (requestPassword()) {
-        alert("Access granted!");
-        document.getElementById("protectedContent").style.display = "block";
-    }
+if (requestPassword()) {
+  alert("Access granted!");
+  document.getElementById("protectedContent").style.display = "block";
+}
 </script>
+
+</body>
+</html>
 
 </body>
 </html>
