@@ -17,13 +17,6 @@
 const password = "mySecret123"; // CHANGE THIS
 let passcode = prompt("Enter password to view this page:");
 
-while (passcode !== password) {
-    if (passcode === null) {
-        // User clicked Cancel
-        alert("Access denied. Closing page...");
-        window.close(); // May not work in all browsers
-        return;
-    }
     alert("Incorrect password! Try again.");
     passcode = prompt("Enter password to view this page:");
 }
