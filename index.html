@@ -1,44 +1,57 @@
 <!DOCTYPE html>
+<html>
 <head>
+<script>
+window.onload = function() {
+  var win = window.open();
+  var iframe = win.document.createElement('iframe');
+  iframe.style.width = '100%';
+  iframe.style.height = '100%';
+  iframe.style.border = 'none';
+  iframe.src = 'https://invicarron.github.io/Schedule/';
+  win.document.body.appendChild(iframe);
+};
+</script>
 <meta charset="UTF-8">
-<title>Canvas</title>
+<title>Password Protected Page</title>
+
 <style>
-  #protectedContent {
-    display: none;
-  }
+    #protectedContent {
+        display: none;
+    }
 </style>
 </head>
+
 <body>
 
 <div id="protectedContent">
-  <h2>Welcome!</h2>
-  <p>This content is hidden until you enter the password.</p>
+    <h2>Welcome To Schedule!</h2>
 </div>
 
 <script>
-const password = "P@$$Pass"; // CHANGE THIS
+    const password = "P@$$Pass"; // CHANGE THIS
 
-function requestPassword() {
-  const input = prompt("Enter password to view this page:");
+    function requestPassword() {
+        const input = prompt("Enter password to view this page:");
 
-  // If user presses Cancel, input === null
-  // Treat Cancel the same as incorrect password
-  if (input === password) {
-    return true;
-  }
+        if (input === null) {
+            alert("Access denied.");
+            return false;
+        }
 
-  alert("Incorrect password! Try again.");
-  return requestPassword(); // keep asking
-}
+        if (input === password) {
+            return true;
+        }
 
-if (requestPassword()) {
-  alert("Access granted!");
-  document.getElementById("protectedContent").style.display = "block";
-}
+        alert("Incorrect password! Try again.");
+        return requestPassword(); // cleaner recursion instead of while loop
+    }
+
+    if (requestPassword()) {
+        alert("Access granted!");
+        document.getElementById("protectedContent").style.display = "block";
+    }
 </script>
-
-</body>
-</html>
 
 </body>
 </html>
@@ -113,9 +126,9 @@ function openIXL() {
       <p></p>
       <style>
         body {
-          background-image: url("https://img.magnific.com/premium-photo/blank-chalkboard_959815-1217.jpg");
+          background-image: url("https://wallpaperaccess.com/full/8678058.jpg");
           background-repeat: no-repeat; /* prevents tiling */
-          background-size: 500%; /* covers half the page */
+          background-size: 300%; /* covers half the page */
           background-attachment: fixed; /* keeps image fixed when scrolling */
         }
       </style>  
